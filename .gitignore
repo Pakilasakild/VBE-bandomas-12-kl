@@ -6,3 +6,7 @@ out/
 # Java
 *.class
 target/
+
+#Overall
+*.gitignore
+
